@@ -4,18 +4,16 @@ public class ObjComida {
     private int Cantidad;
     private Double PrecioFinal;
     private Double PrecioUnitario;
-    private String Descripcion;
     private String Tamaño;
     //creamos constructores
     public ObjComida() {
     }
-    public ObjComida(int tipoComida, int cantidad, Double precioFinal, Double precioUnitario, String descripcion,
-            String tamaño) {
+    public ObjComida(int tipoComida, int cantidad, Double precioFinal, Double precioUnitario, String tamaño) {
         TipoComida = tipoComida;
         Cantidad = cantidad;
         PrecioFinal = precioFinal;
         PrecioUnitario = precioUnitario;
-        Descripcion = descripcion;
+        
         Tamaño = tamaño;
     }
     public int getTipoComida() {
@@ -42,12 +40,7 @@ public class ObjComida {
     public void setPrecioUnitario(Double precioUnitario) {
         PrecioUnitario = precioUnitario;
     }
-    public String getDescripcion() {
-        return Descripcion;
-    }
-    public void setDescripcion(String descripcion) {
-        Descripcion = descripcion;
-    }
+   
     public String getTamaño() {
         return Tamaño;
     }
